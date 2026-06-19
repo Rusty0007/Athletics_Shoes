@@ -1,0 +1,92 @@
+/* =========================================
+   About Us Page Specific Styles
+   ========================================= */
+
+/* Two-Column Story Section */
+.about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: center;
+    margin-top: 60px;
+    margin-bottom: 80px;
+}
+
+.about-text h2 {
+    font-size: 32px;
+    margin-bottom: 24px;
+    color: var(--dark);
+}
+
+.about-text p {
+    font-size: 16px;
+    color: var(--gray-text);
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+
+.about-image img {
+    width: 100%;
+    border-radius: 16px;
+    object-fit: cover;
+    background-color: var(--gray-bg);
+}
+
+/* Three-Column Values Section */
+.values-header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.values-header h2 {
+    font-size: 32px;
+}
+
+.values-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    margin-bottom: 80px;
+}
+
+.value-card {
+    background-color: var(--gray-bg);
+    padding: 40px 30px;
+    border-radius: 16px;
+    text-align: left;
+    transition: transform 0.2s ease;
+}
+
+.value-card:hover {
+    transform: translateY(-5px);
+}
+
+.value-icon {
+    font-size: 32px;
+    display: block;
+    margin-bottom: 20px;
+}
+
+.value-card h3 {
+    font-size: 20px;
+    margin-bottom: 12px;
+}
+
+.value-card p {
+    font-size: 15px;
+    color: var(--gray-text);
+    line-height: 1.6;
+}
+
+/* Mobile Responsiveness for About Page */
+@media (max-width: 768px) {
+    .about-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+        margin-top: 40px;
+    }
+    
+    .values-grid {
+        grid-template-columns: 1fr;
+    }
+}

@@ -1,0 +1,61 @@
+/* Category Hero Banner */
+.category-hero {
+    background-color: var(--dark);
+    color: var(--white);
+    padding: 60px 40px;
+    border-radius: 16px;
+    margin-bottom: 30px;
+    text-align: left;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Adding a subtle lime accent to the banner */
+.category-hero::after {
+    content: '';
+    position: absolute;
+    top: -50px;
+    right: -50px;
+    width: 200px;
+    height: 200px;
+    background-color: var(--lime);
+    border-radius: 50%;
+    opacity: 0.1;
+}
+
+.category-hero-text h1 {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+.category-hero-text p {
+    color: var(--gray-300);
+    font-size: 16px;
+}
+
+/* Quick Category Pills */
+.quick-pills {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 40px;
+    overflow-x: auto;
+}
+
+.quick-pills .pill {
+    padding: 10px 24px;
+    background-color: var(--gray-bg);
+    border: 1px solid #E5E5E5;
+    border-radius: 999px; /* Pill shape from design system */
+    font-family: var(--font-body);
+    font-weight: 600;
+    cursor: pointer;
+    color: var(--gray-600);
+    white-space: nowrap;
+}
+
+.quick-pills .pill.active,
+.quick-pills .pill:hover {
+    background-color: var(--dark);
+    color: var(--white);
+    border-color: var(--dark);
+}

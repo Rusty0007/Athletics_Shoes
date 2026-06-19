@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VelocityX - Shop</title>
+    <link rel="stylesheet" href="../styles/shop.css">
+    <link rel="icon" type="image" href="/assets/icon-logo.png">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="header">
+        <div class="logo">⚡ VelocityX</div>
+        <nav class="desktop-nav">
+            <a href="../landing-page.html">Home</a>
+            <a href="#" class="active">Shop</a>
+            <a href="men.html">Men</a>
+            <a href="/routes/women.html">Women</a>
+            <a href="/routes/about.html">About Us</a>
+            <a href="#">Contact</a>
+        </nav>
+        <div class="header-icons">
+            <span>🔍</span>
+            <span>👤</span>
+            <span>🛒</span>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <h1 class="page-title">All VelocityX Performance Footwear</h1>
+
+        <div class="shop-container">
+            <aside class="sidebar">
+                <h3>FILTERS</h3>
+                
+                <div class="filter-group">
+                    <h4>Category</h4>
+                    <label><input type="checkbox" checked> Running</label>
+                    <label><input type="checkbox"> Training</label>
+                    <label><input type="checkbox"> Trail</label>
+                    <label><input type="checkbox"> Lifestyle</label>
+                </div>
+
+                <div class="filter-group">
+                    <h4>Gender</h4>
+                    <label><input type="checkbox" checked> Men</label>
+                    <label><input type="checkbox"> Women</label>
+                </div>
+
+                <div class="filter-group">
+                    <h4>Size</h4>
+                    <div class="size-grid">
+                        <button>7</button>
+                        <button>8</button>
+                        <button>9</button>
+                        <button>10</button>
+                        <button class="active">11</button>
+                        <button>12</button>
+                        <button>13</button>
+                    </div>
+                </div>
+
+                <div class="filter-group">
+                    <h4>Color</h4>
+                    <div class="color-options">
+                        <div class="color-swatch" style="background-color: #c6ff00;"></div>
+                        <div class="color-swatch" style="background-color: #111;"></div>
+                        <div class="color-swatch" style="background-color: #555;"></div>
+                        <div class="color-swatch" style="background-color: #fff; border: 1px solid #ccc;"></div>
+                    </div>
+                </div>
+
+                <div class="filter-group">
+                    <h4>Price Range</h4>
+                    <input type="range" min="90" max="180" value="180" class="slider">
+                    <div class="price-labels">
+                        <span>$90</span>
+                        <span>$180</span>
+                    </div>
+                </div>
+            </aside>
+
+            <section class="product-area">
+                <div class="product-controls">
+                    <span class="results-count">Results: 124 Products</span>
+                    <div class="sort-by">
+                        <label>Sort By:</label>
+                        <select>
+                            <option>New Arrivals</option>
+                            <option>Price: Low to High</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="mobile-controls">
+                    <button>Filter (2)</button>
+                    <button>Sort</button>
+                </div>
+
+                <div class="product-grid">
+                    <div class="product-card">
+                        <div class="badges">
+                            <span class="badge new">NEW</span>
+                            <span class="badge sale">SALE</span>
+                        </div>
+                        <div class="image-placeholder">
+                            <img src="../assets/s4.png" alt="Velocity X Aero Surge">
+                        </div>
+                        <div class="product-info">
+                            <h3>Velocity X Aero Surge</h3>
+                            <p>Running</p>
+                            <p class="price">$149.99</p>
+                            <button class="add-to-cart">Add to Cart</button>
+                        </div>
+                    </div>
+                    
+                    <div class="product-card">
+                        <div class="badges">
+                            <span class="badge new">NEW</span>
+                            <span class="badge sale">SALE</span>
+                        </div>
+                        <div class="image-placeholder">
+                            <img src="../assets/s2.png" alt="Velocity X Aero Surge">
+                        </div>
+                        <div class="product-info">
+                            <h3>Velocity X Aero Surge</h3>
+                            <p>Running</p>
+                            <p class="price">$149.99</p>
+                            <button class="add-to-cart">Add to Cart</button>
+                        </div>
+                    </div>
+
+                     <div class="product-card">
+                        <div class="badges">
+                            <span class="badge new">NEW</span>
+                            <span class="badge sale">SALE</span>
+                        </div>
+                        <div class="image-placeholder">
+                            <img src="../assets/s3.png" alt="Velocity X Aero Surge">
+                        </div>
+                        <div class="product-info">
+                            <h3>Velocity X Aero Surge</h3>
+                            <p>Running</p>
+                            <p class="price">$149.99</p>
+                            <button class="add-to-cart">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <section class="newsletter">
+        <div class="newsletter-text">
+            <h2>Get 15% Off Your First Order!</h2>
+            <p>Get 15% off your subomout or revoill yours first emert.</p>
+        </div>
+        <form class="newsletter-form">
+            <input type="email" placeholder="Email address">
+            <button type="submit">SUBSCRIBE</button>
+        </form>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-logo">Velocity<span class="highlight">X</span></div>
+        <div class="footer-links">
+            <div class="link-column">
+                <h4>Shop</h4>
+                <a href="#">Shop</a>
+                <a href="#">About Us</a>
+                <a href="#">Contact</a>
+            </div>
+            <div class="link-column">
+                <h4>Company</h4>
+                <a href="#">About</a>
+                <a href="#">Company</a>
+                <a href="#">Terms</a>
+            </div>
+            <div class="link-column">
+                <h4>Support</h4>
+                <a href="#">Terms</a>
+                <a href="#">Careers</a>
+                <a href="#">Terms of Use</a>
+            </div>
+            <div class="link-column">
+                <h4>Legal</h4>
+                <a href="#">Legal oitior</a>
+                <a href="#">Privacy Policy</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

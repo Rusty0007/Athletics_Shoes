@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VelocityX - Women's Footwear</title>
+    <link rel="stylesheet" href="../styles/women.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="header">
+        <div class="logo">Velocity<span class="highlight">X</span></div>
+        <nav class="desktop-nav">
+            <a href="../landing-page.html">Home</a>
+            <a href="shop.html">Shop</a>
+            <a href="men.html">Men</a> 
+            <a href="/routes/women.html" class="active">Women</a>
+            <a href="/routes/about.html">About Us</a>
+            <a href="#">Contact</a>
+        </nav>
+        <div class="header-icons">
+            <span>🔍</span>
+            <span>👤</span>
+            <span>🛒</span>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <section class="category-hero">
+            <div class="category-hero-text">
+                <h1>Women's Performance Collection</h1>
+                <p>Power your potential. Gear designed for every stride, stretch, and sprint.</p>
+            </div>
+        </section>
+
+        <div class="quick-pills">
+            <button class="pill active">All Women's</button>
+            <button class="pill">Running</button>
+            <button class="pill">Training</button>
+            <button class="pill">Studio & Yoga</button>
+            <button class="pill">Lifestyle</button>
+        </div>
+
+        <div class="shop-container">
+            <aside class="sidebar">
+                <h3>FILTERS</h3>
+                
+                <div class="filter-group">
+                    <h4>Size</h4>
+                    <div class="size-grid">
+                        <button>5</button>
+                        <button>6</button>
+                        <button>7</button>
+                        <button class="active">8</button>
+                        <button>9</button>
+                        <button>10</button>
+                    </div>
+                </div>
+
+                <div class="filter-group">
+                    <h4>Color</h4>
+                    <div class="color-options">
+                        <div class="color-swatch" style="background-color: #c6ff00;"></div>
+                        <div class="color-swatch" style="background-color: #111;"></div>
+                        <div class="color-swatch" style="background-color: #f7f7f7; border: 1px solid #ccc;"></div>
+                        <div class="color-swatch" style="background-color: #ffb6c1;"></div> </div>
+                </div>
+
+                <div class="filter-group">
+                    <h4>Price Range</h4>
+                    <input type="range" min="80" max="160" value="160" class="slider">
+                    <div class="price-labels">
+                        <span>$80</span>
+                        <span>$160</span>
+                    </div>
+                </div>
+            </aside>
+
+            <section class="product-area">
+                <div class="product-controls">
+                    <span class="results-count">Results: 56 Products</span>
+                    <div class="sort-by">
+                        <label>Sort By:</label>
+                        <select>
+                            <option>New Arrivals</option>
+                            <option>Best Sellers</option>
+                            <option>Price: Low to High</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="product-grid">
+                    <div class="product-card">
+                        <div class="badges">
+                            <span class="badge new">NEW</span>
+                        </div>
+                        <div class="image-placeholder">
+                            <img src="../assets/s4.png" alt="Women's Flex Air">
+                        </div>
+                        <div class="product-info">
+                            <h3>Flex Air</h3>
+                            <p>Women's Running Shoes</p>
+                            <p class="price">$84.99</p>
+                            <button class="add-to-cart">Add To Cart</button>
+                        </div>
+                    </div>
+                    
+                    <div class="product-card">
+                        <div class="image-placeholder">
+                            <img src="../assets/shoe-placeholder-1.png" alt="Women's Core Studio"> </div>
+                        <div class="product-info">
+                            <h3>Core Studio Pro</h3>
+                            <p>Women's Training Shoes</p>
+                            <p class="price">$89.99</p>
+                            <button class="add-to-cart">Add To Cart</button>
+                        </div>
+                    </div>
+
+                    <div class="product-card">
+                        <div class="badges">
+                            <span class="badge sale">SALE</span>
+                        </div>
+                        <div class="image-placeholder">
+                            <img src="../assets/shoe-placeholder-2.png" alt="Women's Cloud Strider">
+                        </div>
+                        <div class="product-info">
+                            <h3>Cloud Strider</h3>
+                            <p>Women's Lifestyle</p>
+                            <p class="price">$74.99</p>
+                            <button class="add-to-cart">Add To Cart</button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    </body>
+</html>
